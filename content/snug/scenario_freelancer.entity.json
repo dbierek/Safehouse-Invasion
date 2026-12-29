@@ -602,9 +602,7 @@
 				},
 				"m_aSequences": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"feed3e78e04bad38"
-					]
+					"value": ["feed3e78e04bad38"]
 				},
 				"m_bHideItems": {
 					"type": "bool",
@@ -617,15 +615,11 @@
 			},
 			"events": {
 				"OnStop": {
-					"TransmitEvent": [
-						"feed19008d62a15a"
-					]
+					"TransmitEvent": ["feed19008d62a15a"]
 				}
 			},
 			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				]
+				"AudioEmitters": ["fffffffffffffffe"]
 			}
 		},
 		"feed51ab04f42fc6": {
@@ -640,9 +634,7 @@
 				},
 				"m_aTracksAndGroups": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"feedea7712e46ce0"
-					],
+					"value": ["feedea7712e46ce0"],
 					"postInit": true
 				}
 			}
@@ -659,9 +651,7 @@
 				},
 				"m_aItems": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"feed2d2514852f24"
-					]
+					"value": ["feed2d2514852f24"]
 				},
 				"m_bRestoreValueAfterEnd": {
 					"type": "bool",
@@ -692,23 +682,13 @@
 					"value": {
 						"data": [
 							[
-								0,
-								-0.25535133481025696,
-								-0.22673986852169037,
-								0.5668497085571289,
-								-0.6046396493911743,
-								0.34010979533195496,
-								0,
-								-0.25535133481025696
+								0, -0.25535133481025696,
+								-0.22673986852169037, 0.5668497085571289,
+								-0.6046396493911743, 0.34010979533195496,
+								0, -0.25535133481025696
 							],
 							[
-								1,
-								-0.17977137863636017,
-								0,
-								0,
-								0,
-								0,
-								0,
+								1, -0.17977137863636017, 0, 0, 0, 0, 0,
 								-0.17977137863636017
 							]
 						]
@@ -719,23 +699,12 @@
 					"value": {
 						"data": [
 							[
-								0,
-								-86.81672668457031,
-								3.838348388671875,
-								-9.595870971679688,
-								10.235595703125,
-								-5.7575225830078125,
-								0,
-								-86.81672668457031
+								0, -86.81672668457031, 3.838348388671875,
+								-9.595870971679688, 10.235595703125,
+								-5.7575225830078125, 0, -86.81672668457031
 							],
 							[
-								1,
-								-88.09617614746094,
-								0,
-								0,
-								0,
-								0,
-								0,
+								1, -88.09617614746094, 0, 0, 0, 0, 0,
 								-88.09617614746094
 							]
 						]
@@ -746,23 +715,12 @@
 					"value": {
 						"data": [
 							[
-								0,
-								-1.9959040880203247,
-								-0.790823221206665,
-								1.9770580530166624,
-								-2.1088619232177734,
-								1.1862348318099976,
-								0,
-								-1.9959040880203247
+								0, -1.9959040880203247, -0.790823221206665,
+								1.9770580530166624, -2.1088619232177734,
+								1.1862348318099976, 0, -1.9959040880203247
 							],
 							[
-								1,
-								-1.732296347618103,
-								0,
-								0,
-								0,
-								0,
-								0,
+								1, -1.732296347618103, 0, 0, 0, 0, 0,
 								-1.732296347618103
 							]
 						]
@@ -772,26 +730,8 @@
 					"type": "ZCurve",
 					"value": {
 						"data": [
-							[
-								0,
-								180,
-								0,
-								0,
-								0,
-								0,
-								0,
-								180
-							],
-							[
-								1,
-								180,
-								0,
-								0,
-								0,
-								0,
-								0,
-								180
-							]
+							[0, 180, 0, 0, 0, 0, 0, 180],
+							[1, 180, 0, 0, 0, 0, 0, 180]
 						]
 					}
 				},
@@ -800,23 +740,12 @@
 					"value": {
 						"data": [
 							[
-								0,
-								1.6200569868087769,
-								0.06017095968127251,
-								-0.15042740106582642,
-								0.16045589745044708,
-								-0.0902564376592636,
-								0,
-								1.6200569868087769
+								0, 1.6200569868087769, 0.06017095968127251,
+								-0.15042740106582642, 0.16045589745044708,
+								-0.0902564376592636, 0, 1.6200569868087769
 							],
 							[
-								1,
-								1.600000023841858,
-								0,
-								0,
-								0,
-								0,
-								0,
+								1, 1.600000023841858, 0, 0, 0, 0, 0,
 								1.600000023841858
 							]
 						]
@@ -827,23 +756,12 @@
 					"value": {
 						"data": [
 							[
-								0,
-								-150.54541015625,
-								9.616424560546877,
-								-24.041061401367188,
-								25.643798828125,
-								-14.424636840820312,
-								0,
-								-150.54541015625
+								0, -150.54541015625, 9.616424560546877,
+								-24.041061401367188, 25.643798828125,
+								-14.424636840820312, 0, -150.54541015625
 							],
 							[
-								1,
-								-153.75088500976562,
-								0,
-								0,
-								0,
-								0,
-								0,
+								1, -153.75088500976562, 0, 0, 0, 0, 0,
 								-153.75088500976562
 							]
 						]
@@ -942,12 +860,8 @@
 				}
 			},
 			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				],
-				"Replicable": [
-					"fffffffffffffffe"
-				]
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
 			}
 		},
 		"cafe9439b95f5aa7": {
@@ -994,12 +908,8 @@
 				}
 			},
 			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				],
-				"Replicable": [
-					"fffffffffffffffe"
-				]
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
 			}
 		},
 		"cafe460648c370d7": {
@@ -1046,12 +956,8 @@
 				}
 			},
 			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				],
-				"Replicable": [
-					"fffffffffffffffe"
-				]
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
 			}
 		},
 		"cafea726761287fd": {
@@ -1098,12 +1004,8 @@
 				}
 			},
 			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				],
-				"Replicable": [
-					"fffffffffffffffe"
-				]
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
 			}
 		},
 		"cafeb439b8017081": {
@@ -1150,12 +1052,8 @@
 				}
 			},
 			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				],
-				"Replicable": [
-					"fffffffffffffffe"
-				]
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
 			}
 		},
 		"cafebdb596325b86": {
@@ -1202,12 +1100,8 @@
 				}
 			},
 			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				],
-				"Replicable": [
-					"fffffffffffffffe"
-				]
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
 			}
 		},
 		"cafe7d7a317912ca": {
@@ -1254,12 +1148,8 @@
 				}
 			},
 			"subsets": {
-				"AudioEmitters": [
-					"fffffffffffffffe"
-				],
-				"Replicable": [
-					"fffffffffffffffe"
-				]
+				"AudioEmitters": ["fffffffffffffffe"],
+				"Replicable": ["fffffffffffffffe"]
 			}
 		},
 		"abcda11a4ea50001": {
@@ -1632,9 +1522,7 @@
 			"properties": {
 				"m_aValues": {
 					"type": "TArray<SEntityTemplateReference>",
-					"value": [
-						"abcda11a4ea50001"
-					]
+					"value": ["abcda11a4ea50001"]
 				}
 			}
 		},

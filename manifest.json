@@ -1,11 +1,11 @@
 {
 	"$schema": "https://raw.githubusercontent.com/hitman-rs/simple-mod-framework/main/docs/.gitbook/assets/manifest-schema.json",
-	"version": "0.1.0",
+	"version": "0.2.0",
 	"id": "AtomicForce.FreelancerFinalStand",
 	"name": "Freelancer: Final Stand",
 	"description": "A Hitman WoA mod about the battle for the Freelancer Safehouse",
 	"authors": ["AtomicForce"],
-	"frameworkVersion": "3.0.9",
+	"frameworkVersion": "3.0.10",
 	"url": "https://github.com/dbierek/Freelancer-Final-Stand",
 	"conditions": {
 		"supportedGames": ["h3"]
