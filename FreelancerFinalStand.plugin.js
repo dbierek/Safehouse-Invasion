@@ -10,8 +10,7 @@ const SCENE =
 	"assembly:/_pro/scenes/safehouse/freelancer_final_stand/scene_freelancer.entity"
 const PARENT_LOCATION = "LOCATION_PARENT_SAFEHOUSE_FREELANCER"
 const LOCATION = "LOCATION_SAFEHOUSE_FREELANCER"
-const BACKGROUND =
-	"images/safehouse/freelancer_final_stand/background.jpg"
+const BACKGROUND = "images/safehouse/freelancer_final_stand/background.jpg"
 
 const parentLocation = {
 	Id: "LOCATION_PARENT_SAFEHOUSE_FREELANCER",
