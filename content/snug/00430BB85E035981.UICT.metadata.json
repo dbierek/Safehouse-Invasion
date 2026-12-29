@@ -1,0 +1,8 @@
+{
+	"id": "[assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_03.uic].pc_entitytype",
+	"type": "UICT",
+	"references": [
+		"002C4526CC9753E6",
+		"[assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_03.uic].pc_entityblueprint"
+	]
+}
