@@ -2267,6 +2267,18 @@
 	],
 	"overrideDeletes": [
 		{
+			"ref": "17b34ef1d0b3d942",
+			"externalScene": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entitytype"
+		},
+		{
+			"ref": "a1af08b4b0cb5a21",
+			"externalScene": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entitytype"
+		},
+		{
+			"ref": "a3c0e058ae53340b",
+			"externalScene": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entitytype"
+		},
+		{
 			"ref": "504baf7c60254048",
 			"externalScene": "[assembly:/_pro/scenes/missions/snug/mission_vanilla.brick].pc_entitytype"
 		},
