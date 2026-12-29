@@ -1,6 +1,6 @@
 {
 	"$schema": "https://raw.githubusercontent.com/hitman-rs/simple-mod-framework/main/docs/.gitbook/assets/manifest-schema.json",
-	"version": "0.3.0",
+	"version": "0.4.0",
 	"id": "AtomicForce.SafehouseInvasion",
 	"name": "Safehouse Invasion",
 	"description": "A Hitman WoA mod about the battle for the Freelancer Safehouse",

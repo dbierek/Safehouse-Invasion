@@ -34,8 +34,7 @@ const parentLocation = {
 		IsLocked: false,
 		UpcomingContent: false,
 		UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-		Background:
-			"images/safehouse/safehouse_invasion/background.jpg",
+		Background: "images/safehouse/safehouse_invasion/background.jpg",
 		Order: 0,
 		LimitedLoadout: false,
 		NormalLoadoutUnlock: "",
@@ -69,8 +68,7 @@ const subLocation = {
 		IsLocked: false,
 		UpcomingContent: false,
 		UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-		Background:
-			"images/safehouse/safehouse_invasion/background.jpg",
+		Background: "images/safehouse/safehouse_invasion/background.jpg",
 		Order: 0,
 		LimitedLoadout: false,
 		ProgressionKey: "LOCATION_SAFEHOUSE_FREELANCER",

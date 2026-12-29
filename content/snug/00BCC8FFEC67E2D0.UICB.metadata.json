@@ -1,7 +1,5 @@
 {
 	"id": "[assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf?/safehouse_invasion_map.slice_03.uic].pc_entityblueprint",
 	"type": "UICB",
-	"references": [
-		"00578D925459143F"
-	]
+	"references": ["00578D925459143F"]
 }
