@@ -1,6 +1,6 @@
 {
-	"factory": "[assembly:/_pro/scenes/bricks/menumapsetup_atomicforce_freelancer_final_stand.brick].pc_entitytype",
-	"blueprint": "[assembly:/_pro/scenes/bricks/menumapsetup_atomicforce_freelancer_final_stand.brick].pc_entityblueprint",
+	"factory": "[assembly:/_pro/scenes/bricks/menumapsetup_safehouse_freelancer_final_stand.brick].pc_entitytype",
+	"blueprint": "[assembly:/_pro/scenes/bricks/menumapsetup_safehouse_freelancer_final_stand.brick].pc_entityblueprint",
 	"subType": "brick",
 	"rootEntity": "fffffffffffffffe",
 	"subEntities": {
@@ -12,7 +12,7 @@
 		},
 		"feedd11488b36d5c": {
 			"parent": "fffffffffffffffe",
-			"name": "MenuMapSetup_AtomicForce_FreelancerFinalStand",
+			"name": "MenuMapSetup_Safehouse_FreelancerFinalStand",
 			"factory": "[modules:/zentity.class].pc_entitytype",
 			"blueprint": "[modules:/zentity.class].pc_entityblueprint"
 		},

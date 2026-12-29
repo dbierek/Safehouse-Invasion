@@ -1,6 +1,6 @@
 {
-	"factory": "[assembly:/_pro/scenes/atomicforce/freelancer_final_stand/scenario_freelancer.entity].pc_entitytemplate",
-	"blueprint": "[assembly:/_pro/scenes/atomicforce/freelancer_final_stand/scenario_freelancer.entity].pc_entityblueprint",
+	"factory": "[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scenario_freelancer.entity].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scenario_freelancer.entity].pc_entityblueprint",
 	"subType": "scene",
 	"rootEntity": "fffffffffffffffe",
 	"subEntities": {

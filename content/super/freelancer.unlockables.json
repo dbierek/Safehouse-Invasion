@@ -1,5 +1,5 @@
 {
-	"LOCATION_PARENT_ATOMICFORCE_FREELANCER": {
+	"LOCATION_PARENT_SAFEHOUSE_FREELANCER": {
 		"Guid": "25e19f08-6567-5778-9c1d-8140136f0864",
 		"Type": "location",
 		"Subtype": "location",
@@ -11,26 +11,26 @@
 		"Capabilities": [],
 		"Qualities": {},
 		"Properties": {
-			"Icon": "images/atomicforce/freelancer_final_stand/tile.jpg",
-			"LockedIcon": "images/atomicforce/freelancer_final_stand/tile.jpg",
+			"Icon": "images/safehouse/freelancer_final_stand/tile.jpg",
+			"LockedIcon": "images/safehouse/freelancer_final_stand/tile.jpg",
 			"DlcImage": "images/livetile/dlc/tile_hitman3.jpg",
 			"DlcName": "GAME_STORE_METADATA_S3_GAME_TITLE",
 			"IsLocked": false,
 			"UpcomingContent": false,
 			"UpcomingKey": "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			"Background": "images/atomicforce/freelancer_final_stand/background.jpg",
+			"Background": "images/safehouse/freelancer_final_stand/background.jpg",
 			"Order": 0,
 			"LimitedLoadout": false,
 			"NormalLoadoutUnlock": "",
-			"ProgressionKey": "LOCATION_ATOMICFORCE_FREELANCER",
+			"ProgressionKey": "LOCATION_SAFEHOUSE_FREELANCER",
 			"Season": 1,
 			"RequiredResources": [
-				"[assembly:/_pro/scenes/atomicforce/freelancer_final_stand/scene_freelancer.entity].entitytemplate"
+				"[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scene_freelancer.entity].entitytemplate"
 			],
 			"Entitlements": ["H1_LEGACY_STANDARD"]
 		}
 	},
-	"LOCATION_ATOMICFORCE_FREELANCER": {
+	"LOCATION_SAFEHOUSE_FREELANCER": {
 		"Guid": "8bc16786-fc0a-4ef3-b242-247e6801222c",
 		"Type": "location",
 		"Subtype": "sublocation",
@@ -42,27 +42,27 @@
 		"Capabilities": [],
 		"Qualities": {},
 		"Properties": {
-			"ParentLocation": "LOCATION_PARENT_ATOMICFORCE_FREELANCER",
-			"Icon": "images/atomicforce/freelancer_final_stand/tile.jpg",
-			"LockedIcon": "images/atomicforce/freelancer_final_stand/tile.jpg",
+			"ParentLocation": "LOCATION_PARENT_SAFEHOUSE_FREELANCER",
+			"Icon": "images/safehouse/freelancer_final_stand/tile.jpg",
+			"LockedIcon": "images/safehouse/freelancer_final_stand/tile.jpg",
 			"DlcImage": "images/livetile/dlc/tile_hitman3.jpg",
 			"DlcName": "GAME_STORE_METADATA_S3_GAME_TITLE",
 			"IsLocked": false,
 			"UpcomingContent": false,
 			"UpcomingKey": "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			"Background": "images/atomicforce/freelancer_final_stand/background.jpg",
+			"Background": "images/safehouse/freelancer_final_stand/background.jpg",
 			"Order": 0,
 			"LimitedLoadout": false,
-			"ProgressionKey": "LOCATION_ATOMICFORCE_FREELANCER",
+			"ProgressionKey": "LOCATION_SAFEHOUSE_FREELANCER",
 			"CreateContractId": "ea93f204-1003-4490-aae6-346ca9b4d0ed",
 			"HideProgression": false,
 			"RequiredResources": [
-				"[assembly:/_pro/scenes/atomicforce/freelancer_final_stand/scene_freelancer.entity].entitytemplate"
+				"[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scene_freelancer.entity].entitytemplate"
 			],
 			"Entitlements": ["H1_LEGACY_EXPANSION"]
 		}
 	},
-	"STARTING_LOCATION_ATOMICFORCE_FREELANCER_DEFAULT": {
+	"STARTING_LOCATION_SAFEHOUSE_FREELANCER_DEFAULT": {
 		"Guid": "94e34042-1526-593f-b3f8-afa99f71884c",
 		"Type": "access",
 		"Subtype": "startinglocation",
@@ -74,7 +74,7 @@
 		"Capabilities": [],
 		"Qualities": {},
 		"Properties": {
-			"Location": "LOCATION_ATOMICFORCE_FREELANCER",
+			"Location": "LOCATION_SAFEHOUSE_FREELANCER",
 			"RepositoryId": "86efd1be-3e73-49a1-8c07-409be9f35b3e",
 			"Equip": [],
 			"UnlockOrder": 1

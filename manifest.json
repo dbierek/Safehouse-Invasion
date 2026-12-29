@@ -14,34 +14,34 @@
 		"contentFolders": ["content"],
 		"blobFolders": ["blobs"],
 		"localisation": {
-			"UI_CAMPAIGN_ATOMICFORCE_FREELANCER_FINAL_STAND": {
+			"UI_CAMPAIGN_SAFEHOUSE_FREELANCER_FINAL_STAND": {
 				"english": "Freelancer: Final Stand"
 			},
-			"UI_CONTRACT_ATOMICFORCE_FREELANCER_TITLE": {
+			"UI_CONTRACT_SAFEHOUSE_FREELANCER_TITLE": {
 				"english": "Freelancer: Final Stand"
 			},
-			"UI_CONTRACT_ATOMICFORCE_FREELANCER_DESC": {
+			"UI_CONTRACT_SAFEHOUSE_FREELANCER_DESC": {
 				"english": "Defend the Freelancer Safehouse."
 			},
-			"UI_LOCATION_PARENT_ATOMICFORCE_FREELANCER_COUNTRY": {
+			"UI_LOCATION_PARENT_SAFEHOUSE_FREELANCER_COUNTRY": {
 				"english": "Freelancer Country"
 			},
-			"UI_LOCATION_PARENT_ATOMICFORCE_FREELANCER_CITY": {
+			"UI_LOCATION_PARENT_SAFEHOUSE_FREELANCER_CITY": {
 				"english": "Freelancer Safehouse"
 			},
-			"UI_LOCATION_ATOMICFORCE_FREELANCER_COUNTRY": {
+			"UI_LOCATION_SAFEHOUSE_FREELANCER_COUNTRY": {
 				"english": "Freelancer Country"
 			},
-			"UI_LOCATION_ATOMICFORCE_FREELANCER_CITY": {
+			"UI_LOCATION_SAFEHOUSE_FREELANCER_CITY": {
 				"english": "Freelancer Safehouse"
 			},
-			"UI_LOCATION_ATOMICFORCE_FREELANCER_TITLE": {
+			"UI_LOCATION_SAFEHOUSE_FREELANCER_TITLE": {
 				"english": "Freelancer Safehouse"
 			},
-			"UI_ENTRANCE_ATOMICFORCE_FREELANCER_DEFAULT_NAME": {
+			"UI_ENTRANCE_SAFEHOUSE_FREELANCER_DEFAULT_NAME": {
 				"english": "Safehouse Road"
 			},
-			"UI_ENTRANCE_ATOMICFORCE_FREELANCER_DEFAULT_DESCRIPTION": {
+			"UI_ENTRANCE_SAFEHOUSE_FREELANCER_DEFAULT_DESCRIPTION": {
 				"english": "47 arrives on the road to the safehouse."
 			}
 		},

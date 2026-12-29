@@ -1,9 +1,9 @@
 {
 	"86efd1be-3e73-49a1-8c07-409be9f35b3e": {
 		"ID_": "86efd1be-3e73-49a1-8c07-409be9f35b3e",
-		"Description": "UI_ENTRANCE_ATOMICFORCE_FREELANCER_DEFAULT_DESCRIPTION",
-		"Image": "images/atomicforce/freelancer_final_stand/entrance/default.jpg",
+		"Description": "UI_ENTRANCE_SAFEHOUSE_FREELANCER_DEFAULT_DESCRIPTION",
+		"Image": "images/safehouse/freelancer_final_stand/entrance/default.jpg",
 		"Name": "EntranceFreelancerDefault",
-		"Name_LOC": "UI_ENTRANCE_ATOMICFORCE_FREELANCER_DEFAULT_NAME"
+		"Name_LOC": "UI_ENTRANCE_SAFEHOUSE_FREELANCER_DEFAULT_NAME"
 	}
 }
