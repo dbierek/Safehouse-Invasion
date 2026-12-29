@@ -1,9 +1,0 @@
-{
-	"id": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_03.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
-	"type": "ASET",
-	"references": [
-		"[assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_03.uic].pc_entitytype",
-		"002F0C25E6E34D14",
-		"[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_03.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint"
-	]
-}

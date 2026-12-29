@@ -3,7 +3,7 @@
 	"blueprint": "[assembly:/_pro/scenes/frontend/mainmenu.entity].pc_entityblueprint",
 	"patch": [
 		{
-			"AddExternalScene": "[assembly:/_pro/scenes/bricks/menumapsetup_safehouse_freelancer_final_stand.brick].pc_entitytype"
+			"AddExternalScene": "[assembly:/_pro/scenes/bricks/menumapsetup_safehouse_invasion.brick].pc_entitytype"
 		}
 	],
 	"patchVersion": 7

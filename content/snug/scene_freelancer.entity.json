@@ -1,6 +1,6 @@
 {
-	"factory": "[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scene_freelancer.entity].pc_entitytemplate",
-	"blueprint": "[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scene_freelancer.entity].pc_entityblueprint",
+	"factory": "[assembly:/_pro/scenes/safehouse/safehouse_invasion/scene_freelancer.entity].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/scenes/safehouse/safehouse_invasion/scene_freelancer.entity].pc_entityblueprint",
 	"subType": "scene",
 	"rootEntity": "fffffffffffffffe",
 	"subEntities": {
@@ -16,7 +16,7 @@
 	"pinConnectionOverrides": [],
 	"pinConnectionOverrideDeletes": [],
 	"externalScenes": [
-		"[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scenario_freelancer.entity].pc_entitytemplate"
+		"[assembly:/_pro/scenes/safehouse/safehouse_invasion/scenario_freelancer.entity].pc_entitytemplate"
 	],
 	"quickEntityVersion": 3.2,
 	"extraFactoryReferences": [],

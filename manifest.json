@@ -1,12 +1,12 @@
 {
 	"$schema": "https://raw.githubusercontent.com/hitman-rs/simple-mod-framework/main/docs/.gitbook/assets/manifest-schema.json",
 	"version": "0.3.0",
-	"id": "AtomicForce.FreelancerFinalStand",
-	"name": "Freelancer: Final Stand",
+	"id": "AtomicForce.SafehouseInvasion",
+	"name": "Safehouse Invasion",
 	"description": "A Hitman WoA mod about the battle for the Freelancer Safehouse",
 	"authors": ["AtomicForce"],
 	"frameworkVersion": "3.0.10",
-	"url": "https://github.com/dbierek/Freelancer-Final-Stand",
+	"url": "https://github.com/dbierek/Safehouse-Invasion",
 	"conditions": {
 		"supportedGames": ["h3"]
 	},
@@ -14,11 +14,11 @@
 		"contentFolders": ["content"],
 		"blobFolders": ["blobs"],
 		"localisation": {
-			"UI_CAMPAIGN_SAFEHOUSE_FREELANCER_FINAL_STAND": {
-				"english": "Freelancer: Final Stand"
+			"UI_CAMPAIGN_SAFEHOUSE_INVASION": {
+				"english": "Safehouse Invasion"
 			},
 			"UI_CONTRACT_SAFEHOUSE_FREELANCER_TITLE": {
-				"english": "Freelancer: Final Stand"
+				"english": "Safehouse Invasion"
 			},
 			"UI_CONTRACT_SAFEHOUSE_FREELANCER_DESC": {
 				"english": "Defend the Freelancer Safehouse."
@@ -45,6 +45,6 @@
 				"english": "47 arrives on the road to the safehouse."
 			}
 		},
-		"peacockPlugins": ["FreelancerFinalStand.plugin.js"]
+		"peacockPlugins": ["SafehouseInvasion.plugin.js"]
 	}
 }

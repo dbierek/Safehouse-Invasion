@@ -11,21 +11,21 @@
 		"Capabilities": [],
 		"Qualities": {},
 		"Properties": {
-			"Icon": "images/safehouse/freelancer_final_stand/tile.jpg",
-			"LockedIcon": "images/safehouse/freelancer_final_stand/tile.jpg",
+			"Icon": "images/safehouse/safehouse_invasion/tile.jpg",
+			"LockedIcon": "images/safehouse/safehouse_invasion/tile.jpg",
 			"DlcImage": "images/livetile/dlc/tile_hitman3.jpg",
 			"DlcName": "GAME_STORE_METADATA_S3_GAME_TITLE",
 			"IsLocked": false,
 			"UpcomingContent": false,
 			"UpcomingKey": "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			"Background": "images/safehouse/freelancer_final_stand/background.jpg",
+			"Background": "images/safehouse/safehouse_invasion/background.jpg",
 			"Order": 0,
 			"LimitedLoadout": false,
 			"NormalLoadoutUnlock": "",
 			"ProgressionKey": "LOCATION_SAFEHOUSE_FREELANCER",
 			"Season": 1,
 			"RequiredResources": [
-				"[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scene_freelancer.entity].entitytemplate"
+				"[assembly:/_pro/scenes/safehouse/safehouse_invasion/scene_freelancer.entity].entitytemplate"
 			],
 			"Entitlements": ["H1_LEGACY_STANDARD"]
 		}
@@ -43,21 +43,21 @@
 		"Qualities": {},
 		"Properties": {
 			"ParentLocation": "LOCATION_PARENT_SAFEHOUSE_FREELANCER",
-			"Icon": "images/safehouse/freelancer_final_stand/tile.jpg",
-			"LockedIcon": "images/safehouse/freelancer_final_stand/tile.jpg",
+			"Icon": "images/safehouse/safehouse_invasion/tile.jpg",
+			"LockedIcon": "images/safehouse/safehouse_invasion/tile.jpg",
 			"DlcImage": "images/livetile/dlc/tile_hitman3.jpg",
 			"DlcName": "GAME_STORE_METADATA_S3_GAME_TITLE",
 			"IsLocked": false,
 			"UpcomingContent": false,
 			"UpcomingKey": "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
-			"Background": "images/safehouse/freelancer_final_stand/background.jpg",
+			"Background": "images/safehouse/safehouse_invasion/background.jpg",
 			"Order": 0,
 			"LimitedLoadout": false,
 			"ProgressionKey": "LOCATION_SAFEHOUSE_FREELANCER",
 			"CreateContractId": "ea93f204-1003-4490-aae6-346ca9b4d0ed",
 			"HideProgression": false,
 			"RequiredResources": [
-				"[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scene_freelancer.entity].entitytemplate"
+				"[assembly:/_pro/scenes/safehouse/safehouse_invasion/scene_freelancer.entity].entitytemplate"
 			],
 			"Entitlements": ["H1_LEGACY_EXPANSION"]
 		}

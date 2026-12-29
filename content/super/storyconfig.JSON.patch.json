@@ -5,10 +5,10 @@
 			"path": "/0",
 			"value": {
 				"Type": "mission",
-				"Name": "UI_CAMPAIGN_SAFEHOUSE_FREELANCER_FINAL_STAND",
+				"Name": "UI_CAMPAIGN_SAFEHOUSE_INVASION",
 				"Image": "",
 				"Properties": {
-					"BackgroundImage": "images/safehouse/freelancer_final_stand/background.jpg"
+					"BackgroundImage": "images/safehouse/safehouse_invasion/background.jpg"
 				},
 				"StoryData": [
 					{

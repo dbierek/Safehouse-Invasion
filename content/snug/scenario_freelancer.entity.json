@@ -1,6 +1,6 @@
 {
-	"factory": "[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scenario_freelancer.entity].pc_entitytemplate",
-	"blueprint": "[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scenario_freelancer.entity].pc_entityblueprint",
+	"factory": "[assembly:/_pro/scenes/safehouse/safehouse_invasion/scenario_freelancer.entity].pc_entitytemplate",
+	"blueprint": "[assembly:/_pro/scenes/safehouse/safehouse_invasion/scenario_freelancer.entity].pc_entityblueprint",
 	"subType": "scene",
 	"rootEntity": "fffffffffffffffe",
 	"subEntities": {
@@ -1344,20 +1344,20 @@
 		},
 		"abcdb6b75c79256d": {
 			"parent": "abcdf4e206c344e8",
-			"name": "freelancer_final_stand.SLICE_00",
-			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_00.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
-			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_00.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
+			"name": "safehouse_invasion_map.SLICE_00",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf?/safehouse_invasion_map.slice_00.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf?/safehouse_invasion_map.slice_00.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_pMovieResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"id": "[assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf].pc_swf",
+						"id": "[assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf].pc_swf",
 						"type": "normal"
 					}
 				},
 				"m_sClassName": {
 					"type": "ZString",
-					"value": "freelancer_final_stand.SLICE_00"
+					"value": "safehouse_invasion_map.SLICE_00"
 				}
 			}
 		},
@@ -1464,20 +1464,20 @@
 		},
 		"abcdd27feb088fc2": {
 			"parent": "abcdf4e206c344e8",
-			"name": "freelancer_final_stand.SLICE_01",
-			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_01.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
-			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_01.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
+			"name": "safehouse_invasion_map.SLICE_01",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf?/safehouse_invasion_map.slice_01.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf?/safehouse_invasion_map.slice_01.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_pMovieResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"id": "[assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf].pc_swf",
+						"id": "[assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf].pc_swf",
 						"type": "normal"
 					}
 				},
 				"m_sClassName": {
 					"type": "ZString",
-					"value": "freelancer_final_stand.SLICE_01"
+					"value": "safehouse_invasion_map.SLICE_01"
 				}
 			}
 		},
@@ -1584,20 +1584,20 @@
 		},
 		"abcdc9b9e55c0563": {
 			"parent": "abcdf4e206c344e8",
-			"name": "freelancer_final_stand.SLICE_02",
-			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_02.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
-			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_02.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
+			"name": "safehouse_invasion_map.SLICE_02",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf?/safehouse_invasion_map.slice_02.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf?/safehouse_invasion_map.slice_02.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_pMovieResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"id": "[assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf].pc_swf",
+						"id": "[assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf].pc_swf",
 						"type": "normal"
 					}
 				},
 				"m_sClassName": {
 					"type": "ZString",
-					"value": "freelancer_final_stand.SLICE_02"
+					"value": "safehouse_invasion_map.SLICE_02"
 				}
 			}
 		},
@@ -1704,20 +1704,20 @@
 		},
 		"abcdd7c79fe2e3f6": {
 			"parent": "abcdf4e206c344e8",
-			"name": "freelancer_final_stand.SLICE_03",
-			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_03.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
-			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf?/freelancer_final_stand.slice_03.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
+			"name": "safehouse_invasion_map.SLICE_03",
+			"factory": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf?/safehouse_invasion_map.slice_03.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entitytype",
+			"blueprint": "[assembly:/templates/aspectdummy.aspect]([assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf?/safehouse_invasion_map.slice_03.uic].entitytype,[modules:/zuicontrollayoutlegacyaspect.class].entitytype).pc_entityblueprint",
 			"properties": {
 				"m_pMovieResource": {
 					"type": "ZRuntimeResourceID",
 					"value": {
-						"id": "[assembly:/_pro/scenes/safehouse/freelancer_final_stand/maps/freelancer_final_stand.swf].pc_swf",
+						"id": "[assembly:/_pro/scenes/safehouse/safehouse_invasion/maps/safehouse_invasion_map.swf].pc_swf",
 						"type": "normal"
 					}
 				},
 				"m_sClassName": {
 					"type": "ZString",
-					"value": "freelancer_final_stand.SLICE_03"
+					"value": "safehouse_invasion_map.SLICE_03"
 				}
 			}
 		},

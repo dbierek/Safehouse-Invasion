@@ -1,4 +1,4 @@
-// Peacock plugin for Freelancer: Final Stand.
+// Peacock plugin for Safehouse Invasion.
 // SMF already hands Peacock the contract, unlockables and images. This adds what
 // Peacock keeps itself: the location, its entrance and the campaign menu entry.
 const { log, LogLevel } = require("@peacockproject/core/loggingInterop")
@@ -7,10 +7,10 @@ const { getUserData } = require("@peacockproject/core/databaseHandler")
 const CONTRACT_ID = "984aeb2a-bfdb-4428-9e71-10644e5756f4"
 const ENTRANCE_ID = "86efd1be-3e73-49a1-8c07-409be9f35b3e"
 const SCENE =
-	"assembly:/_pro/scenes/safehouse/freelancer_final_stand/scene_freelancer.entity"
+	"assembly:/_pro/scenes/safehouse/safehouse_invasion/scene_freelancer.entity"
 const PARENT_LOCATION = "LOCATION_PARENT_SAFEHOUSE_FREELANCER"
 const LOCATION = "LOCATION_SAFEHOUSE_FREELANCER"
-const BACKGROUND = "images/safehouse/freelancer_final_stand/background.jpg"
+const BACKGROUND = "images/safehouse/safehouse_invasion/background.jpg"
 
 const parentLocation = {
 	Id: "LOCATION_PARENT_SAFEHOUSE_FREELANCER",
@@ -27,22 +27,22 @@ const parentLocation = {
 	Capabilities: [],
 	Qualities: {},
 	Properties: {
-		Icon: "images/safehouse/freelancer_final_stand/tile.jpg",
-		LockedIcon: "images/safehouse/freelancer_final_stand/tile.jpg",
+		Icon: "images/safehouse/safehouse_invasion/tile.jpg",
+		LockedIcon: "images/safehouse/safehouse_invasion/tile.jpg",
 		DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
 		DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
 		IsLocked: false,
 		UpcomingContent: false,
 		UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
 		Background:
-			"images/safehouse/freelancer_final_stand/background.jpg",
+			"images/safehouse/safehouse_invasion/background.jpg",
 		Order: 0,
 		LimitedLoadout: false,
 		NormalLoadoutUnlock: "",
 		ProgressionKey: "LOCATION_SAFEHOUSE_FREELANCER",
 		Season: 1,
 		RequiredResources: [
-			"[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scene_freelancer.entity].entitytemplate"
+			"[assembly:/_pro/scenes/safehouse/safehouse_invasion/scene_freelancer.entity].entitytemplate"
 		],
 		Entitlements: []
 	}
@@ -62,22 +62,22 @@ const subLocation = {
 	Qualities: {},
 	Properties: {
 		ParentLocation: "LOCATION_PARENT_SAFEHOUSE_FREELANCER",
-		Icon: "images/safehouse/freelancer_final_stand/tile.jpg",
-		LockedIcon: "images/safehouse/freelancer_final_stand/tile.jpg",
+		Icon: "images/safehouse/safehouse_invasion/tile.jpg",
+		LockedIcon: "images/safehouse/safehouse_invasion/tile.jpg",
 		DlcImage: "images/livetile/dlc/tile_hitman3.jpg",
 		DlcName: "GAME_STORE_METADATA_S3_GAME_TITLE",
 		IsLocked: false,
 		UpcomingContent: false,
 		UpcomingKey: "UI_MENU_LIVETILE_CONTENT_UPCOMING_HEADLINE",
 		Background:
-			"images/safehouse/freelancer_final_stand/background.jpg",
+			"images/safehouse/safehouse_invasion/background.jpg",
 		Order: 0,
 		LimitedLoadout: false,
 		ProgressionKey: "LOCATION_SAFEHOUSE_FREELANCER",
 		CreateContractId: "ea93f204-1003-4490-aae6-346ca9b4d0ed",
 		HideProgression: false,
 		RequiredResources: [
-			"[assembly:/_pro/scenes/safehouse/freelancer_final_stand/scene_freelancer.entity].entitytemplate"
+			"[assembly:/_pro/scenes/safehouse/safehouse_invasion/scene_freelancer.entity].entitytemplate"
 		],
 		Entitlements: []
 	}
@@ -85,7 +85,7 @@ const subLocation = {
 
 const newProgression = () => ({ Xp: 0, Level: 1, PreviouslySeenXp: 0 })
 
-module.exports = function freelancerFinalStand(controller) {
+module.exports = function safehouseInvasion(controller) {
 	const { configs, getVersionedConfig } = controller.configManager
 
 	configs.Entrances[SCENE] = [ENTRANCE_ID]
@@ -103,7 +103,7 @@ module.exports = function freelancerFinalStand(controller) {
 
 	// Profiles made before the mod was installed don't have the location yet.
 	controller.hooks.onUserLogin.tap(
-		"FreelancerFinalStand",
+		"SafehouseInvasion",
 		(gameVersion, userId) => {
 			if (gameVersion === "h3") {
 				getUserData(
@@ -116,13 +116,13 @@ module.exports = function freelancerFinalStand(controller) {
 	)
 
 	controller.hooks.contributeCampaigns.tap(
-		"FreelancerFinalStand",
+		"SafehouseInvasion",
 		(campaigns, genSingleMission, _genSingleVideo, gameVersion) => {
 			if (gameVersion !== "h3") return
 
 			campaigns.push({
 				Type: "",
-				Name: "UI_CAMPAIGN_SAFEHOUSE_FREELANCER_FINAL_STAND",
+				Name: "UI_CAMPAIGN_SAFEHOUSE_INVASION",
 				Image: "",
 				BackgroundImage: BACKGROUND,
 				Properties: { BackgroundImage: BACKGROUND },
@@ -131,5 +131,5 @@ module.exports = function freelancerFinalStand(controller) {
 		}
 	)
 
-	log(LogLevel.INFO, "Freelancer: Final Stand loaded.", "plugins")
+	log(LogLevel.INFO, "Safehouse Invasion loaded.", "plugins")
 }
