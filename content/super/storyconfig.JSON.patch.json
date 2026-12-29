@@ -1,0 +1,23 @@
+{
+	"patch": [
+		{
+			"op": "add",
+			"path": "/0",
+			"value": {
+				"Type": "mission",
+				"Name": "UI_CAMPAIGN_ATOMICFORCE_FREELANCER_FINAL_STAND",
+				"Image": "",
+				"Properties": {
+					"BackgroundImage": "images/atomicforce/freelancer_final_stand/background.jpg"
+				},
+				"StoryData": [
+					{
+						"Type": "Mission",
+						"Id": "984aeb2a-bfdb-4428-9e71-10644e5756f4"
+					}
+				]
+			}
+		}
+	],
+	"id": "[assembly:/_pro/online/default/cloudstorage/resources/storyconfig.json].pc_json"
+}
